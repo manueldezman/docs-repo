@@ -6,4 +6,4 @@ This repository pairs with `product-repo`. The pages describe the delivery and u
 
 `main` is the starting point for the tutorial. The three pages have no `depends_on` metadata.
 
-`agent-mapping-complete` shows the expected result. Each page has a `depends_on` list that points at the product files that can make it wrong.
+Step 4 of the tutorial adds a `depends_on` list to each page. The list points at the product files that can make the page wrong.
